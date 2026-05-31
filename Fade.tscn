@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://boaom6t6ot8xf"]
+
+[ext_resource type="Script" uid="uid://csf32cg6x8qq5" path="res://Fade.gd" id="1_4o364"]
+
+[node name="fade" type="CanvasLayer" unique_id=1490203170]
+script = ExtResource("1_4o364")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=772147727]
+custom_minimum_size = Vector2(960, 540)
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

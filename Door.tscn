@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://pi3ullev2o6i"]
+
+[ext_resource type="Script" uid="uid://bpf8jw0jxm1e5" path="res://door.gd" id="1_jbk66"]
+[ext_resource type="Texture2D" uid="uid://but7xbc25rsr6" path="res://door_frame.png" id="2_38qdo"]
+[ext_resource type="Texture2D" uid="uid://pcxyyx3g31nt" path="res://door_inner_red.png" id="3_r6baa"]
+[ext_resource type="Script" uid="uid://bqyja1eak4fcu" path="res://detect_area.gd" id="4_idmte"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e2xr8"]
+size = Vector2(40, 53)
+
+[node name="Door" type="Node2D" unique_id=1001358443]
+script = ExtResource("1_jbk66")
+
+[node name="DoorFrame" type="Sprite2D" parent="." unique_id=1001102377]
+texture = ExtResource("2_38qdo")
+
+[node name="DoorInner" type="Sprite2D" parent="." unique_id=564752623]
+texture = ExtResource("3_r6baa")
+
+[node name="DetectArea" type="Area2D" parent="." unique_id=1623184204]
+collision_layer = 0
+collision_mask = 31
+script = ExtResource("4_idmte")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectArea" unique_id=241062286]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_e2xr8")
+
+[connection signal="body_entered" from="DetectArea" to="DetectArea" method="_on_body_entered"]
+[connection signal="body_exited" from="DetectArea" to="DetectArea" method="_on_body_exited"]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://xsbn0aa5ls17"]
+
+[ext_resource type="Script" uid="uid://ded013wm1v0w" path="res://diamond.gd" id="1_ljrss"]
+[ext_resource type="Texture2D" uid="uid://dabmlisfcmdd4" path="res://gem_blue.png" id="2_ljrss"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ljrss"]
+
+[node name="Diamond" type="Area2D" unique_id=1227738164]
+collision_layer = 0
+collision_mask = 10
+script = ExtResource("1_ljrss")
+gem_color = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1483499672]
+position = Vector2(0, 3)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_ljrss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1446995109]
+shape = SubResource("CircleShape2D_ljrss")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

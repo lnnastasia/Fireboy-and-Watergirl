@@ -1,0 +1,172 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cobij0sr7bo1v"]
+
+[ext_resource type="Texture2D" uid="uid://uifofjnmslwq" path="res://players/watergirl1.png" id="1_7arw6"]
+[ext_resource type="Texture2D" uid="uid://d2gv8oei3viol" path="res://players/watergirl2.png" id="2_hluk1"]
+[ext_resource type="Texture2D" uid="uid://dpdtp3fwtfjlm" path="res://players/watergirl3.png" id="3_wf4h5"]
+[ext_resource type="Texture2D" uid="uid://dy02ph23da5vr" path="res://players/watergirl4.png" id="4_2n2uw"]
+[ext_resource type="Texture2D" uid="uid://btw0yv8t8a8am" path="res://players/watergirl5.png" id="5_2uggy"]
+[ext_resource type="Texture2D" uid="uid://c0uiwokuirq0n" path="res://players/watergirl6.png" id="6_0v45v"]
+[ext_resource type="Texture2D" uid="uid://cap6adgmetvvm" path="res://players/watergirl7.png" id="7_hqbvy"]
+[ext_resource type="Texture2D" uid="uid://c37tcd70kjqn2" path="res://players/watergirl8.png" id="8_7sta0"]
+[ext_resource type="Texture2D" uid="uid://c48eevehww3q3" path="res://players/watergirl9.png" id="9_xfcea"]
+[ext_resource type="Texture2D" uid="uid://bx2122ojgkfwi" path="res://players/watergirl10.png" id="10_t1um0"]
+[ext_resource type="Texture2D" uid="uid://dwu7qrfdj567w" path="res://players/watergirl11.png" id="11_6usu4"]
+[ext_resource type="Texture2D" uid="uid://bgwn2im4cy6ck" path="res://players/watergirl12.png" id="12_bnwlh"]
+[ext_resource type="Texture2D" uid="uid://tf6rgas8f587" path="res://players/watergirl13.png" id="13_8tut1"]
+[ext_resource type="Texture2D" uid="uid://b3ab673sgioh" path="res://players/watergirl14.png" id="14_hw5g7"]
+[ext_resource type="Texture2D" uid="uid://cr581cy1r14vu" path="res://players/watergirl15.png" id="15_a4ap0"]
+[ext_resource type="Texture2D" uid="uid://bcufj5ifjroop" path="res://players/watergirl16.png" id="16_yi588"]
+[ext_resource type="Texture2D" uid="uid://hrn0laiijmsu" path="res://players/watergirl31.png" id="17_xqumr"]
+[ext_resource type="Texture2D" uid="uid://caqg6y57nk63b" path="res://players/watergirl32.png" id="18_4ua4g"]
+[ext_resource type="Texture2D" uid="uid://8sw03c5726ns" path="res://players/watergirl33.png" id="19_wuefj"]
+[ext_resource type="Texture2D" uid="uid://dfesxly8biaa2" path="res://players/watergirl34.png" id="20_3rycg"]
+[ext_resource type="Texture2D" uid="uid://btgo1xrmjq7ds" path="res://players/watergirl35.png" id="21_dbs1b"]
+[ext_resource type="Texture2D" uid="uid://chptu88qgf45a" path="res://players/watergirl36.png" id="22_6go3v"]
+[ext_resource type="Texture2D" uid="uid://l01jfdlqfiw2" path="res://players/watergirl37.png" id="22_7arw6"]
+[ext_resource type="Texture2D" uid="uid://dhjhx1xpdd0ht" path="res://players/watergirl27.png" id="24_ykuib"]
+[ext_resource type="Texture2D" uid="uid://cmx4wb3q8gg6k" path="res://players/watergirl28.png" id="25_pbion"]
+[ext_resource type="Texture2D" uid="uid://7wludnl6h3kt" path="res://players/watergirl29.png" id="26_j8xvj"]
+[ext_resource type="Texture2D" uid="uid://wfcv2opyke2n" path="res://players/watergirl30.png" id="27_26f0b"]
+[ext_resource type="Texture2D" uid="uid://bxs7ms7w2jn74" path="res://players/watergirl17.png" id="28_1121q"]
+[ext_resource type="Texture2D" uid="uid://n35ijvq580xp" path="res://players/watergirl18.png" id="29_0e1th"]
+[ext_resource type="Texture2D" uid="uid://b4yaxuea4cq3v" path="res://players/watergirl19.png" id="30_bajwn"]
+[ext_resource type="Texture2D" uid="uid://bwe58xwrt7tpo" path="res://players/watergirl20.png" id="31_c7x3v"]
+[ext_resource type="Texture2D" uid="uid://cxm0ku8ynfx7h" path="res://players/watergirl21.png" id="32_eevsl"]
+[ext_resource type="Texture2D" uid="uid://c8tuxmw5pkbra" path="res://players/watergirl22.png" id="33_jlco1"]
+[ext_resource type="Texture2D" uid="uid://c8724lvraafxm" path="res://players/watergirl23.png" id="34_pqsrj"]
+[ext_resource type="Texture2D" uid="uid://cu3gceopgya4p" path="res://players/watergirl24.png" id="35_egn5l"]
+[ext_resource type="Texture2D" uid="uid://bxak3clu13uk3" path="res://players/watergirl25.png" id="36_dj21c"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7arw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_hluk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wf4h5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2n2uw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2uggy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0v45v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hqbvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7sta0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xfcea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_t1um0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6usu4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bnwlh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8tut1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hw5g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_a4ap0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_yi588")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_4ua4g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wuefj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3rycg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_dbs1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_6go3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7arw6")
+}],
+"loop": true,
+"name": &"jump_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_ykuib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_pbion")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_j8xvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_26f0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_xqumr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4ua4g")
+}],
+"loop": true,
+"name": &"jump_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_1121q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_0e1th")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_bajwn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_c7x3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_eevsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_jlco1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_pqsrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_egn5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_dj21c")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]

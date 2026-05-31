@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cbm5ohdduvj6l"]
+
+[ext_resource type="Texture2D" uid="uid://qgpaehppybqf" path="res://button_up.png" id="1_lc4xp"]
+[ext_resource type="Script" uid="uid://2qbf0tp5f1ni" path="res://area_2d.gd" id="2_0kkfq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mc1yv"]
+size = Vector2(18, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8x75a"]
+size = Vector2(18, 2)
+
+[node name="Button" type="StaticBody2D" unique_id=866873246]
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=678572565]
+texture = ExtResource("1_lc4xp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=538285688]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_mc1yv")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2053965934]
+collision_mask = 255
+script = ExtResource("2_0kkfq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1119232205]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_8x75a")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

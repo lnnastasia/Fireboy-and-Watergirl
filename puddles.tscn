@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b5frjebw2tb32"]
+
+[ext_resource type="Texture2D" uid="uid://icpmdykciq2h" path="res://tilе/lava.png" id="1_qbxw6"]
+[ext_resource type="Script" uid="uid://bw0tj8m5bi6fk" path="res://puddles.gd" id="1_xqpv4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qbxw6"]
+size = Vector2(99, 10)
+
+[node name="Puddles" type="Area2D" unique_id=558929495]
+script = ExtResource("1_xqpv4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=398687098]
+light_mask = 10
+visibility_layer = 0
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_qbxw6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=226559053]
+position = Vector2(-6.556511e-07, -2)
+scale = Vector2(1.53125, 0.62499994)
+texture = ExtResource("1_qbxw6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
